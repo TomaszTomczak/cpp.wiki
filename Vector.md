@@ -25,6 +25,7 @@ Allocator	-	An allocator that is used to acquire/release memory and to construct
 
 ### Member functions
 
+| Name          | Description |
 |---------------|----------------------------------|
 | (constructor) | constructs the vector            |
 | (destructor)  | destructs the vector             |
